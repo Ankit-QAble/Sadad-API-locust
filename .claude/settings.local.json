@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import aiohttp; print\\('aiohttp', aiohttp.__version__\\)\")",
+      "Bash(pip3 install *)",
+      "Bash(pip install *)",
+      "Bash(python3 -m locust -f locustfile.py)",
+      "Read(//tmp/**)",
+      "Bash(jobs)",
+      "Bash(xargs kill -9)",
+      "Bash(python3 -m locust -f locustfile.py --web-port 8089)",
+      "Bash(curl -s http://localhost:8089/)",
+      "Bash(pkill -f \"locust\")",
+      "Bash(python3 -m locust -f locustfile.py --users 10 --spawn-rate 2)",
+      "Bash(python3 -m locust -f locustfile.py --users 1 --spawn-rate 1)"
+    ]
+  }
+}
